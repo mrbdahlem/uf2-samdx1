@@ -4,7 +4,7 @@
   "description": "Remove usbmodem interfaces",
   "main": "clean.js",
   "dependencies": {
-    "plist": "^2.1.0"
+    "plist": "^6.0.1"
   },
   "author": "",
   "license": "MIT"
